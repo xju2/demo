@@ -1,0 +1,26 @@
+[project]
+name = "demo"
+version = "0.1.0.dev0"
+description = "A demo Agentic AI project"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "Xiangyang Ju", email = "xju@lbl.gov"}
+]
+dependencies = [
+    "classy>=3.3.3.0",
+    "ipywidgets>=8.1.7",
+    "jupyterlab>=4.4.10",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.2.1",
+    "scipy>=1.16.3",
+    "smolagents[openai]>=1.22.0",
+]
+
+
+[project.urls]
+homepage = "https://github.com/HEP-KE/demo"
+repository = "https://github.com/HEP-KE/demo"
